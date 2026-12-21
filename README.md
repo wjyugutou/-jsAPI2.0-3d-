@@ -1,5 +1,7 @@
 # runcode
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 各种新奇的代码块演示
 
 | 序号 | 页面名称            | 说明        |
