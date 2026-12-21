@@ -17,7 +17,7 @@
     "codesandbox"
   ],
   "author": "gyratesky@gmail.com",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "homepage": "https://github.com/gyrate/runcode/blob/main/README.md",
   "devDependencies": {
     "serve": "^11.2.0"
